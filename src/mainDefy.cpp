@@ -423,6 +423,7 @@ void setup(void)
     Combos.reserveStorage();
     Autoshift.reserveStorage();
     CapsWordTrigger.reserveStorage();
+    keyRoleManager.reserve_hold_tap_storage(); // Must stay last: appended after every other slice
 
     // Keep the HID begin after the Kaleidoscope setup.
     HID().begin();
